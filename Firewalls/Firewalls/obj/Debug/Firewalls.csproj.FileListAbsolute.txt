@@ -1,0 +1,10 @@
+C:\Users\PizzaEX\source\repos\Firewalls\Firewalls\bin\Debug\Firewalls.exe.config
+C:\Users\PizzaEX\source\repos\Firewalls\Firewalls\bin\Debug\Firewalls.exe
+C:\Users\PizzaEX\source\repos\Firewalls\Firewalls\bin\Debug\Firewalls.pdb
+C:\Users\PizzaEX\source\repos\Firewalls\Firewalls\obj\Debug\Firewalls.csproj.AssemblyReference.cache
+C:\Users\PizzaEX\source\repos\Firewalls\Firewalls\obj\Debug\Firewalls.Properties.Resources.resources
+C:\Users\PizzaEX\source\repos\Firewalls\Firewalls\obj\Debug\Firewalls.csproj.GenerateResource.cache
+C:\Users\PizzaEX\source\repos\Firewalls\Firewalls\obj\Debug\Firewalls.csproj.CoreCompileInputs.cache
+C:\Users\PizzaEX\source\repos\Firewalls\Firewalls\obj\Debug\Firewalls.exe
+C:\Users\PizzaEX\source\repos\Firewalls\Firewalls\obj\Debug\Firewalls.pdb
+C:\Users\PizzaEX\source\repos\Firewalls\Firewalls\obj\Debug\Firewalls.Firewall.resources
